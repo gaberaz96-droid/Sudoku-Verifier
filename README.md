@@ -215,10 +215,4 @@ Open them with [diagrams.net](https://app.diagrams.net/) to inspect or edit the 
 - Improve interruption handling and concurrent result collection.
 - Support configurable input paths and clearer error messages.
 
-## License
 
-No license file is included in the supplied project. Add a `LICENSE` file before granting permissions for reuse.
-
-## Author
-
-Developed as a Java programming/concurrency project. Update this section with the repository owner's preferred name, profile, and contact links.
